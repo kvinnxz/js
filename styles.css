@@ -1,0 +1,23 @@
+@keyframes cambiarFondo {
+  0% {
+    background-color: #a8a7a7;
+  }
+  25% {
+    background-color: #80e9e9;
+  }
+  50% {
+    background-color: rgb(247, 130, 130);
+  }
+  100% {
+    background-color: rgb(188, 248, 153);
+  }
+}
+
+/* Estilos generales del body */
+* {
+  animation-name: cambiarFondo; /* Nombre de la animación aplicada */
+  animation-duration: 5s; /* Duración de cada ciclo */
+  animation-iteration-count: infinite; /* Se repite infinitamente */
+  animation-timing-function: ease-in-out; /* Transición suave */
+  overflow-x: hidden; /* Oculta el scroll horizontal */
+}
